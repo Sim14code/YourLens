@@ -52,6 +52,6 @@ YourLens is a powerful accessibility-focused Chrome extension that leverages Goo
 
 ## Built By
 
-**Team Stuff Coders** for the **Impetus Hackathon**
+**Team StuffCoders** 
 - **Amey Ghatol**
 - **Simar Ahluwalia**
